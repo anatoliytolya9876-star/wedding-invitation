@@ -44,7 +44,7 @@ body {
 .rsvp-form {
   position: absolute;
   z-index: 2;
-  top: 88.90%;
+  top: 87.90%;
   left: 9%;
   width: 82%;
   margin: 0;
@@ -184,7 +184,7 @@ body {
 .success-panel {
   position: absolute;
   z-index: 4;
-  top: 88.90%;
+  top: 87.90%;
   left: 8.5%;
   width: 83%;
   min-height: 300px;
