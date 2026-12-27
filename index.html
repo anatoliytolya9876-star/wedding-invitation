@@ -2,148 +2,81 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#343b22">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f8f6">
   <meta name="description" content="Свадебное приглашение Романа и Анны — 29 января 2027 года.">
-  <title>Роман & Анна — свадебное приглашение</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <title>Роман &amp; Анна — свадебное приглашение</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Перейти к приглашению</a>
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="script hero-kicker">Приглашаем на свадьбу</p>
-        <h1 id="hero-title" class="hero-names"><span>Роман</span><i>&</i><span>Анна</span></h1>
-        <p class="hero-date">29 . 01 . 2027</p>
+  <main class="page-shell">
+    <img
+      class="invitation-art"
+      src="assets/invitation-background.jpg"
+      alt="Свадебное приглашение Романа и Анны. 29 января 2027 года. Место проведения, программа, дресс-код и детали праздника."
+      fetchpriority="high"
+      decoding="async"
+    >
+
+    <form id="rsvp-form" class="rsvp-form" novalidate aria-label="Анкета гостя">
+      <div class="field-group">
+        <label class="field-label" for="guest-name">Ваше ФИО</label>
+        <input
+          class="text-control name-control"
+          id="guest-name"
+          name="guestName"
+          type="text"
+          autocomplete="name"
+          maxlength="150"
+          placeholder="Введите ФИО"
+          required
+        >
       </div>
-    </section>
 
-    <div class="ribbon ribbon-on-olive" aria-hidden="true"><img src="assets/silk-ribbon.webp" alt=""></div>
-
-    <section class="welcome olive-panel section-pad" aria-labelledby="welcome-title">
-      <div class="panel-inner narrow">
-        <h2 id="welcome-title" class="section-title light-title">Дорогие гости!</h2>
-        <p class="body-copy light-copy">В нашей жизни наступает особенный момент — мы решили стать одной семьёй.</p>
-        <p class="body-copy light-copy">И в этот важный для нас день нам очень хочется видеть рядом родных и близких людей.</p>
-        <div class="date-ornament"><span></span><strong>29 . 01 . 27</strong><span></span></div>
-        <p class="body-copy light-copy">Будем рады вместе с вами разделить радость этого события и самые тёплые моменты этого дня.</p>
-        <img class="candles" src="assets/three-candles.webp" alt="Три свечи с бантами">
-        <p class="script welcome-signoff">Будем ждать вас!</p>
-      </div>
-    </section>
-
-    <section class="venue olive-panel section-pad" aria-labelledby="venue-title">
-      <div class="panel-inner narrow">
-        <h2 id="venue-title" class="section-title light-title">Место проведения</h2>
-        <div class="venue-card">
-          <h3>ЗАГС г. Екатеринбурга</h3>
-          <p>ул. Кузнецова, 2</p>
+      <fieldset class="field-group attendance-group">
+        <legend class="field-label">Будете ли вы с нами в этот день?</legend>
+        <div class="attendance-options">
+          <label class="attendance-option">
+            <input type="radio" name="attendance" value="Буду" required>
+            <span class="radio-mark" aria-hidden="true"></span>
+            <span>Да, буду</span>
+          </label>
+          <label class="attendance-option">
+            <input type="radio" name="attendance" value="Не смогу">
+            <span class="radio-mark" aria-hidden="true"></span>
+            <span>К сожалению, нет</span>
+          </label>
         </div>
-        <div class="venue-divider" aria-hidden="true">✦</div>
-        <div class="venue-card">
-          <h3>с. Роща</h3>
-          <p>ул. Первомайская, 14</p>
-        </div>
+      </fieldset>
+
+      <div class="field-group music-group">
+        <label class="field-label" for="guest-music">Ваши любимые треки</label>
+        <textarea
+          class="text-control music-control"
+          id="guest-music"
+          name="music"
+          maxlength="500"
+          rows="2"
+          placeholder="Напишите исполнителей или названия песен"
+        ></textarea>
       </div>
-    </section>
 
-    <div class="ribbon ribbon-on-olive" aria-hidden="true"><img src="assets/silk-ribbon.webp" alt=""></div>
+      <button class="submit-button" type="submit">
+        <span class="button-label">Отправить ответ</span>
+      </button>
 
-    <section class="photo-section photo-main" aria-label="Фотография Романа и Анны">
-      <img src="assets/couple-green.webp" alt="Роман и Анна вместе на прогулке" loading="lazy">
-      <img class="photo-roses" src="assets/rose-border.webp" alt="" aria-hidden="true" loading="lazy">
-    </section>
-
-    <div class="ribbon ribbon-on-cream" aria-hidden="true"><img src="assets/silk-ribbon.webp" alt=""></div>
-
-    <section class="schedule cream-panel section-pad" aria-labelledby="schedule-title">
-      <div class="panel-inner narrow">
-        <h2 id="schedule-title" class="section-title">Программа дня</h2>
-        <div class="timeline">
-          <article class="timeline-item">
-            <time datetime="2027-01-29T13:00">13:00</time>
-            <div><h3>Регистрация в ЗАГСе</h3><p>Время тёплых объятий и радостных встреч.</p><p class="timeline-place">ЗАГС г. Екатеринбурга</p></div>
-          </article>
-          <article class="timeline-item">
-            <time datetime="2027-01-29T19:00">19:00</time>
-            <div><h3>Праздничный вечер</h3><p>Вас ждёт вкусная еда и много радостных моментов.</p><p class="timeline-place">с. Роща, ул. Первомайская, 14</p></div>
-          </article>
-          <article class="timeline-item">
-            <time datetime="2027-01-30T01:00">01:00</time>
-            <div><h3>Завершение вечера</h3><p>Пусть этот день запомнится навсегда.</p></div>
-          </article>
-        </div>
+      <div class="honey-field" aria-hidden="true">
+        <label for="website">Не заполняйте это поле</label>
+        <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
       </div>
-    </section>
+      <p id="form-error" class="form-error" role="alert" aria-live="assertive"></p>
+    </form>
 
-    <div class="ribbon ribbon-on-cream" aria-hidden="true"><img src="assets/silk-ribbon.webp" alt=""></div>
-
-    <section class="dresscode olive-panel section-pad" aria-labelledby="dresscode-title">
-      <div class="panel-inner narrow">
-        <h2 id="dresscode-title" class="section-title light-title">Дресс-код</h2>
-        <p class="body-copy light-copy">Мы будем очень рады, если в своих нарядах вы поддержите цветовую гамму нашего торжества.</p>
-        <p class="palette-label">Основной цвет: оливковый</p>
-        <div class="swatches" aria-label="Оливковый цвет"><span class="swatch olive-swatch"></span></div>
-        <p class="palette-label">Дополнительные цвета: чёрный и белый</p>
-        <div class="swatches" aria-label="Чёрный и белый цвета"><span class="swatch black-swatch"></span><span class="swatch white-swatch"></span></div>
-      </div>
-    </section>
-
-    <div class="ribbon ribbon-on-olive" aria-hidden="true"><img src="assets/silk-ribbon.webp" alt=""></div>
-
-    <section class="details cream-panel section-pad" aria-labelledby="details-title">
-      <div class="panel-inner narrow">
-        <h2 id="details-title" class="section-title">Детали</h2>
-        <div class="details-list">
-          <p>Мы просим вассс подтвердить своё присутствие <strong>до 15.01.2027</strong>.</p>
-          <p>Если не знаете, что нам подарить, ваши пожелания в конвертах помогут осуществить наши мечты.</p>
-          <p>Пожалуйста, не дарите нам живые цветы. Мы не успеем насладиться их красотой до нашего отъезда.</p>
-          <p>Будем благодарны, если вы воздержитесь от криков «Горько!» на празднике.</p>
-        </div>
-      </div>
-    </section>
-
-    <div class="ribbon ribbon-on-cream" aria-hidden="true"><img src="assets/silk-ribbon.webp" alt=""></div>
-
-    <section class="photo-section photo-final" aria-label="Роман и Анна под зонтом">
-      <img src="assets/couple-umbrella.webp" alt="Роман и Анна под зонтом" loading="lazy">
-      <img class="photo-roses photo-roses-bottom" src="assets/rose-border.webp" alt="" aria-hidden="true" loading="lazy">
-    </section>
-
-    <div class="ribbon ribbon-on-cream" aria-hidden="true"><img src="assets/silk-ribbon.webp" alt=""></div>
-
-    <section class="rsvp cream-panel section-pad" id="rsvp" aria-labelledby="rsvp-title">
-      <div class="panel-inner form-inner">
-        <h2 id="rsvp-title" class="section-title">Анкета гостя</h2>
-        <p class="form-intro">Пожалуйста, ответьте на несколько вопросов до 15 января 2027 года.</p>
-        <form id="rsvp-form" class="rsvp-form" novalidate>
-          <label class="field-label" for="guest-name">Ваше ФИО</label>
-          <input class="text-field" id="guest-name" name="guestName" type="text" autocomplete="name" maxlength="150" placeholder="Иванов Иван Иванович" required>
-          <fieldset class="attendance-fieldset">
-            <legend class="field-label">Сможете ли вы присутствовать?</legend>
-            <label class="radio-card"><input type="radio" name="attendance" value="Буду" required><span class="radio-mark"></span><span>Да, с удовольствием!</span></label>
-            <label class="radio-card"><input type="radio" name="attendance" value="Не смогу"><span class="radio-mark"></span><span>К сожалению, не смогу</span></label>
-          </fieldset>
-          <label class="field-label" for="guest-music">Ваша любимая музыка <span class="optional">(по желанию)</span></label>
-          <textarea class="text-field music-field" id="guest-music" name="music" maxlength="500" rows="3" placeholder="Исполнитель, песня или музыкальное пожелание"></textarea>
-          <div class="honey-field" aria-hidden="true"><label for="website">Не заполняйте это поле</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-          <p class="privacy-note">Ваш ответ будет передан организаторам торжества.</p>
-          <p id="form-error" class="form-message error-message" role="alert" aria-live="polite"></p>
-          <button class="submit-button" type="submit"><span>Отправить ответ</span><span aria-hidden="true">↗</span></button>
-        </form>
-        <div id="success-panel" class="success-panel" hidden role="status" aria-live="polite">
-          <div class="success-flower" aria-hidden="true">✧</div>
-          <h3 class="script">Спасибо!</h3>
-          <p>Ваш ответ получен. Мы очень рады, что вы уделили время нашему приглашению.</p>
-          <p class="success-signoff script">До встречи!</p>
-        </div>
-      </div>
-      <img class="bottom-flowers" src="assets/white-bouquets.webp" alt="Белые розы" loading="lazy">
+    <section id="success-panel" class="success-panel" hidden role="status" aria-live="polite">
+      <div class="success-flower" aria-hidden="true">✧</div>
+      <h1>Спасибо!</h1>
+      <p>Ваш ответ получен.</p>
+      <p class="success-script">До встречи!</p>
     </section>
   </main>
   <script src="script.js"></script>
